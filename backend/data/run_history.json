@@ -1,0 +1,70 @@
+[
+  {
+    "run_id": "run-seed-001",
+    "timestamp": "2026-12-01T09:30:00Z",
+    "filename": "TechNova_Partial_Invoice_1.pdf",
+    "invoice_no": "INV-TN-2026-001",
+    "vendor_name": "TechNova Supplies",
+    "matched_po": "PO-8802",
+    "amount": 120000.0,
+    "variance_pct": 0.0,
+    "decision": "AUTO-APPROVED",
+    "decision_label": "AUTO-APPROVED (Split PO 1/2)",
+    "summary": "Pre-approved partial invoice #1 for PO-8802 (INR 1,20,000 of INR 2,00,000). Remaining PO balance: INR 80,000.",
+    "stages": [
+      {
+        "stage_name": "AI Multimodal Ingestion & Confidence Check",
+        "ai_or_rule_tag": "AI: Gemini 2.5 Flash",
+        "status": "PASSED",
+        "latency_ms": 1120,
+        "reasoning": "Clean digital PDF parsed with 0.99 confidence.",
+        "details_json": {
+          "confidence_score": 0.99,
+          "is_scanned": false
+        }
+      },
+      {
+        "stage_name": "Completeness, Math Sanity & Self-Correction Loop",
+        "ai_or_rule_tag": "Rule + AI Critic",
+        "status": "PASSED",
+        "latency_ms": 4,
+        "reasoning": "All required fields present; subtotal (102,000) + tax (18,000) == total (120,000).",
+        "details_json": {
+          "math_diff": 0.0,
+          "critic_triggered": false
+        }
+      },
+      {
+        "stage_name": "Duplicate Invoice Guard",
+        "ai_or_rule_tag": "Deterministic Rule",
+        "status": "PASSED",
+        "latency_ms": 2,
+        "reasoning": "No prior invoice INV-TN-2026-001 found for TechNova Supplies.",
+        "details_json": {
+          "duplicate_found": false
+        }
+      },
+      {
+        "stage_name": "PO Lookup, Semantic Embedding Match & Tolerance Engine",
+        "ai_or_rule_tag": "Rule + Vector Embeddings",
+        "status": "PASSED",
+        "latency_ms": 6,
+        "reasoning": "Matched PO-8802 (Total: 200,000). Partial invoice 120,000 leaves 80,000 remaining.",
+        "details_json": {
+          "po_number": "PO-8802",
+          "remaining_balance_after": 80000.0
+        }
+      },
+      {
+        "stage_name": "Final Decision & Executive Audit Summary",
+        "ai_or_rule_tag": "Deterministic Rule",
+        "status": "PASSED",
+        "latency_ms": 2,
+        "reasoning": "Auto-approved as Split PO 1/2.",
+        "details_json": {
+          "decision": "AUTO-APPROVED"
+        }
+      }
+    ]
+  }
+]

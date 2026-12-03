@@ -1,0 +1,38 @@
+[
+  {
+    "po_number": "PO-8801",
+    "vendor_name": "Apex Cloud Services",
+    "description": "Enterprise Cloud Hosting & Managed Kubernetes Cluster (Q4 Annual Plan)",
+    "po_total": 100000.0,
+    "currency": "INR",
+    "status": "OPEN",
+    "department": "Engineering Infrastructure"
+  },
+  {
+    "po_number": "PO-8802",
+    "vendor_name": "TechNova Supplies",
+    "description": "Workstation Laptops, Docking Stations & Ergonomic Monitors Batch",
+    "po_total": 200000.0,
+    "currency": "INR",
+    "status": "OPEN",
+    "department": "IT Procurement"
+  },
+  {
+    "po_number": "PO-8803",
+    "vendor_name": "Bharat Steel Works",
+    "description": "Galvanized Structural Steel Beams & Fastener Assemblies",
+    "po_total": 50000.0,
+    "currency": "INR",
+    "status": "OPEN",
+    "department": "Facilities & Operations"
+  },
+  {
+    "po_number": "PO-8804",
+    "vendor_name": "Metro Logistics",
+    "description": "Warehouse Racking & Storage Units",
+    "po_total": 75000.0,
+    "currency": "INR",
+    "status": "OPEN",
+    "department": "Supply Chain"
+  }
+]
